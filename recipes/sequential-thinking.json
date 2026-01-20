@@ -1,0 +1,13 @@
+{
+  "mcp_name": "sequential-thinking",
+  "auto_generated": true,
+  "algorithm_version": "v2.1",
+  "rules": {
+    "default_minifier": "first_sentence",
+    "remove_params_description": false
+  },
+  "groups": [],
+  "passthrough": [
+    "sequentialthinking"
+  ]
+}

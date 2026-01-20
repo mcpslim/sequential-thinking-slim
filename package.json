@@ -1,0 +1,40 @@
+{
+  "name": "sequential-thinking-slim",
+  "version": "2025.12.18-slim.1.9",
+  "description": "sequential-thinking MCP (0% less tokens). Quick setup: npx sequential-thinking-slim --setup",
+  "bin": {
+    "sequential-thinking-slim": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "gemini",
+    "chatgpt",
+    "sequential-thinking",
+    "slim",
+    "token-reduction"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "recipes/",
+    "index.js",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mcpslim/sequential-thinking-slim.git"
+  },
+  "mcpslim": {
+    "originalPackage": "@modelcontextprotocol/server-sequential-thinking",
+    "originalVersion": "2025.12.18",
+    "originalTools": 1,
+    "slimTools": 1,
+    "tokenReduction": "0%"
+  },
+  "homepage": "https://mcpslim.github.io/sequential-thinking-slim",
+  "bugs": {
+    "url": "https://github.com/mcpslim/sequential-thinking-slim/issues"
+  }
+}
